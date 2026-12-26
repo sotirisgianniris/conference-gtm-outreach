@@ -1,0 +1,7 @@
+prospect_id,first_name,last_name,company,linkedin_url,source
+p001,Alex,Example,Example Health Analytics,https://www.linkedin.com/in/example-alex,event_app_export
+p002,Sam,Placeholder,Placeholder Security,https://linkedin.com/in/example-sam/,event_app_export
+p003,Alex,Example,Example Health Analytics,https://linkedin.com/in/example-alex?trk=app,event_app_export
+p004,Jordan,Sample,,https://www.linkedin.com/in/example-jordan,event_app_export
+p005,Riley,Demo,Demo Ventures,,event_app_export
+p006,Casey,Test,Test Robotics,https://www.linkedin.com/in/example-casey,event_app_export
