@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080808">
+  <title>Events to Clients - Sotiris Gianniris</title>
+  <meta name="description" content="A custom attendee scraper and LinkedIn campaign around a 10,000+ founder festival in Athens: 433 requests, 59.8% accepted, 2 clients closed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./brand.css?v=portfolio-20261110">
+  <link rel="stylesheet" href="./project.css?v=editorial-layout-2">
+  <script src="./app.js?v=1" defer></script>
+  <link rel="stylesheet" href="./covers.css?v=original-covers-1">
+</head>
+<body class="personal-page monochrome-site project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-signature" href="https://sotirisgianniris.com/" aria-label="Sotiris Gianniris, landing">SG</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="https://sotirisgianniris.com/">landing</a><a href="https://sotirisgianniris.com/#about">me</a><a href="https://sotirisgianniris.com/#portfolio" aria-current="page">portfolio</a><a href="https://sotirisgianniris.com/#contact">contact</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-panel">
+      <header class="project-hero project-cover">
+        <img class="project-cover-image" src="./assets/event-connections.jpg" srcset="./assets/event-connections-800.jpg 800w, ./assets/event-connections.jpg 1536w" sizes="(max-width: 700px) 100vw, 1440px" alt="" width="1536" height="1024" decoding="async" fetchpriority="high">
+        <p class="section-index">portfolio / 03 · outbound</p>
+        <h1>events → clients</h1>
+        <div class="project-intro">
+          <p class="project-lede">A founder festival came to Athens, with more than 10,000 founders by the organiser's count. Instead of hoping to meet the right people in the crowd, I built a scraper for the attendee list and ran LinkedIn outreach around the event.</p>
+          <div class="project-stack"><span>tool stack</span><ul class="stack" aria-label="Tool stack"><li>Custom scrapers</li><li>HeyReach</li><li>Attio</li></ul></div>
+        </div>
+      </header>
+
+      <dl class="project-stats">
+        <div><dt>founders at the event</dt><dd>10,000+</dd></div>
+        <div><dt>connection requests</dt><dd>433</dd></div>
+        <div><dt>accepted</dt><dd>259</dd></div>
+        <div><dt>acceptance rate</dt><dd>59.8%</dd></div>
+        <div><dt>clients closed</dt><dd>2</dd></div>
+      </dl>
+
+
+      <section class="project-block" aria-labelledby="funnel-title">
+        <div class="block-head"><h2 id="funnel-title">the funnel</h2><p>Stages use a logarithmic scale so small outcomes remain visible.</p></div>
+        <ol class="stage-list" id="stages"></ol>
+      </section>
+
+      <section class="project-block" aria-labelledby="why-title">
+        <div class="block-head"><h2 id="why-title">why it worked</h2></div>
+        <ol class="findings">
+          <li><b>59.8%</b><span>of requests were accepted. A shared event gives both sides a reason to connect.</span></li>
+          <li><b>1 list</b><span>The attendee app already held who was coming. Scraping it turned a crowd into a list I could work through.</span></li>
+          <li><b>2 clients</b><span>Closed from the campaign: one in healthtech and one in cybersecurity.</span></li>
+        </ol>
+      </section>
+
+      <section class="project-block" aria-labelledby="method-title">
+        <div class="block-head"><h2 id="method-title">how it was built</h2></div>
+        <ol class="method with-tools">
+          <li><b>scrape</b><span>Custom scrapers pulled the attendee list from the event app.</span>
+            <span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>custom scrapers</span></li>
+          <li><b>reach out</b><span>LinkedIn connection requests to attendees, sent around the event.</span>
+            <span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor"/><path d="M8 7v10M16 7v10M8 12h8" stroke="#000" stroke-width="2.4" stroke-linecap="round"/></svg>HeyReach</span></li>
+          <li><b>close</b><span>Deals tracked and closed in the CRM. Two of those conversations became clients.</span>
+            <span class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 21 18H3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="13" r="2.2" fill="currentColor"/></svg>Attio</span></li>
+        </ol>
+        <p class="fine">The event and the clients are not named.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="personal-footer"><span>© 2026 Sotiris Gianniris</span><a href="https://sotirisgianniris.com/#portfolio">back to portfolio</a></footer>
+</body>
+</html>
